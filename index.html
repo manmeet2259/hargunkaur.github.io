@@ -1,0 +1,2073 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hargun Kaur — Content Creator, Video Editor & Digital Media Enthusiast</title>
+  <meta name="description" content="Hargun Kaur — BJMC student, aspiring content creator and video editor from Ludhiana, Punjab. Specializing in storytelling, short-form content, and social media creativity." />
+  <meta name="keywords" content="Hargun Kaur, content creator, video editor, social media, BJMC, Chandigarh University, Ludhiana, portfolio" />
+  <meta name="author" content="Hargun Kaur" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Hargun Kaur — Content Creator & Video Editor" />
+  <meta property="og:description" content="Aspiring content creator and video editor crafting stories that connect, inspire & engage." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== PAGE LOADER ===== -->
+  <div class="hk-loader" id="hkLoader">
+    <div class="hk-loader__spinner"></div>
+    <p class="hk-loader__text">Loading the story…</p>
+  </div>
+
+  <!-- ===== SCROLL PROGRESS BAR ===== -->
+  <div class="hk-scroll-progress" id="hkScrollProgress"></div>
+
+  <!-- ===== INTERACTIVE CURSOR (desktop) ===== -->
+  <div class="hk-cursor" id="hkCursor"></div>
+  <div class="hk-cursor-dot" id="hkCursorDot"></div>
+
+  <!-- ===== FLOATING BACKGROUND BLOBS ===== -->
+  <div class="hk-blobs" aria-hidden="true">
+    <span class="hk-blob hk-blob--1"></span>
+    <span class="hk-blob hk-blob--2"></span>
+    <span class="hk-blob hk-blob--3"></span>
+  </div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="hk-nav" id="hkNav">
+    <nav class="hk-nav__inner" aria-label="Primary navigation">
+      <a href="#home" class="hk-nav__logo">
+        <span class="hk-nav__logo-mark">HK</span>
+        <span class="hk-nav__logo-text">Hargun Kaur</span>
+      </a>
+      <ul class="hk-nav__menu" id="hkNavMenu">
+        <li><a href="#home" class="hk-nav__link">Home</a></li>
+        <li><a href="#about" class="hk-nav__link">About</a></li>
+        <li><a href="#skills" class="hk-nav__link">Skills</a></li>
+        <li><a href="#services" class="hk-nav__link">Services</a></li>
+        <li><a href="#achievements" class="hk-nav__link">Achievements</a></li>
+        <li><a href="#contact" class="hk-nav__link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="hk-btn hk-btn--small hk-nav__cta">Let's Connect</a>
+      <button class="hk-nav__toggle" id="hkNavToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO SECTION ===== -->
+    <!-- IMAGE: Replace the placeholder photo URL below with Hargun's professional photo -->
+    <section class="hk-hero" id="home">
+      <div class="hk-container hk-hero__grid">
+        <div class="hk-hero__left">
+          <span class="hk-hero__eyebrow hk-reveal">Hello, I'm Hargun 👋</span>
+          <h1 class="hk-hero__title hk-reveal">
+            Creating Stories That <span class="hk-gradient-text">Connect, Inspire</span> &amp; Engage.
+          </h1>
+          <p class="hk-hero__subtitle hk-reveal">
+            I'm Hargun Kaur, a BJMC student, aspiring content creator, and video editor
+            who loves turning ideas into engaging content through creativity, storytelling,
+            and modern digital tools.
+          </p>
+          <div class="hk-hero__actions hk-reveal">
+            <a href="#portfolio" class="hk-btn hk-btn--primary hk-magnetic">View My Work</a>
+            <a href="#contact" class="hk-btn hk-btn--ghost hk-magnetic">Let's Connect</a>
+          </div>
+          <div class="hk-hero__meta hk-reveal">
+            <div class="hk-hero__meta-item">
+              <strong>Based in</strong>
+              <span>Ludhiana, Punjab</span>
+            </div>
+            <div class="hk-hero__meta-item">
+              <strong>Studying</strong>
+              <span>BJMC — Chandigarh University</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hk-hero__right">
+          <div class="hk-hero__visual">
+            <div class="hk-hero__photo-wrap">
+              <img
+                src="https://images.pexels.com/photos/3756679/pexels-photo-3756679.jpeg?auto=compress&cs=tinysrgb&w=700"
+                alt="Hargun Kaur — Content Creator and Video Editor"
+                class="hk-hero__photo"
+                loading="eager"
+              />
+              <div class="hk-hero__photo-glow"></div>
+            </div>
+            <!-- Floating badges -->
+            <span class="hk-badge hk-badge--1">Content Creator</span>
+            <span class="hk-badge hk-badge--2">Video Editor</span>
+            <span class="hk-badge hk-badge--3">Storyteller</span>
+            <span class="hk-badge hk-badge--4">Creative Thinker</span>
+            <span class="hk-badge hk-badge--5">Social Media Enthusiast</span>
+            <span class="hk-badge hk-badge--6">Digital Media Student</span>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="hk-hero__scroll" aria-label="Scroll to about">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="hk-section hk-about" id="about">
+      <div class="hk-container">
+        <div class="hk-section__head hk-reveal">
+          <span class="hk-section__eyebrow">About Me</span>
+          <h2 class="hk-section__title">A young creator with a passion for stories.</h2>
+        </div>
+        <div class="hk-about__grid">
+          <div class="hk-about__text hk-reveal">
+            <p>
+              I am a <strong>BAJMC student</strong> with a strong interest in content creation
+              and digital media. I have recently started learning video editing and enjoy
+              creating engaging short-form content using modern editing tools.
+            </p>
+            <p>
+              I am eager to develop my skills through real-world projects and mentorship in
+              content creation, video editing, and digital marketing.
+            </p>
+            <p>
+              I enjoy observing social media trends, understanding what captures people's
+              attention, and exploring the ideas behind successful campaigns.
+            </p>
+            <p>
+              I am always eager to learn, contribute fresh ideas, and grow my skills in a
+              creative and fast-paced environment.
+            </p>
+            <div class="hk-about__tags">
+              <span>Storytelling</span>
+              <span>Short-form Video</span>
+              <span>Social Media Trends</span>
+              <span>Creative Design</span>
+            </div>
+          </div>
+          <aside class="hk-about__card hk-glass hk-reveal">
+            <h3>Quick Profile</h3>
+            <ul class="hk-about__list">
+              <li><span>Name</span><strong>Hargun Kaur</strong></li>
+              <li><span>Role</span><strong>Content Creator &amp; Video Editor</strong></li>
+              <li><span>Education</span><strong>BAJMC, Chandigarh University</strong></li>
+              <li><span>Location</span><strong>Ludhiana, Punjab, India</strong></li>
+              <li><span>Languages</span><strong>English, Hindi, Punjabi</strong></li>
+              <li><span>Status</span><strong>Open to collaborations</strong></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS SECTION ===== -->
+    <section class="hk-section hk-skills" id="skills">
+      <div class="hk-container">
+        <div class="hk-section__head hk-reveal">
+          <span class="hk-section__eyebrow">Skills &amp; Expertise</span>
+          <h2 class="hk-section__title">Tools &amp; talents I'm building every day.</h2>
+        </div>
+
+        <!-- Creative Skills -->
+        <div class="hk-skills__group hk-reveal">
+          <h3 class="hk-skills__group-title">Creative Skills</h3>
+          <div class="hk-skills__grid">
+            <div class="hk-skill-card"><span class="hk-skill-card__icon">✨</span><p>Content Creation</p></div>
+            <div class="hk-skill-card"><span class="hk-skill-card__icon">💡</span><p>Creative Thinking</p></div>
+            <div class="hk-skill-card"><span class="hk-skill-card__icon">📖</span><p>Storytelling</p></div>
+            <div class="hk-skill-card"><span class="hk-skill-card__icon">🔍</span><p>Trend Spotting</p></div>
+            <div class="hk-skill-card"><span class="hk-skill-card__icon">🪄</span><p>Content Ideation</p></div>
+            <div class="hk-skill-card"><span class="hk-skill-card__icon">✍️</span><p>Script Writing</p></div>
+            <div class="hk-skill-card"><span class="hk-skill-card__icon">🪶</span><p>Poetry Writing</p></div>
+            <div class="hk-skill-card"><span class="hk-skill-card__icon">🎭</span><p>Mimicry &amp; Acting</p></div>
+            <div class="hk-skill-card"><span class="hk-skill-card__icon">🎨</span><p>Illustrations</p></div>
+            <div class="hk-skill-card"><span class="hk-skill-card__icon">🖌️</span><p>Canva Designing</p></div>
+          </div>
+        </div>
+
+        <!-- AI Skills -->
+        <div class="hk-skills__group hk-reveal">
+          <h3 class="hk-skills__group-title">AI Skills</h3>
+          <div class="hk-skills__grid">
+            <div class="hk-skill-card"><span class="hk-skill-card__icon">🤖</span><p>ChatGPT</p></div>
+            <div class="hk-skill-card"><span class="hk-skill-card__icon">💎</span><p>Google Gemini</p></div>
+            <div class="hk-skill-card"><span class="hk-skill-card__icon">🧠</span><p>Claude AI</p></div>
+            <div class="hk-skill-card"><span class="hk-skill-card__icon">📝</span><p>AI Prompt Writing</p></div>
+            <div class="hk-skill-card"><span class="hk-skill-card__icon">⚡</span><p>AI Idea Generation</p></div>
+            <div class="hk-skill-card"><span class="hk-skill-card__icon">🎯</span><p>AI Content Optimization</p></div>
+            <div class="hk-skill-card"><span class="hk-skill-card__icon">🖼️</span><p>AI Image Generation</p></div>
+            <div class="hk-skill-card"><span class="hk-skill-card__icon">🚀</span><p>AI Productivity Tools</p></div>
+          </div>
+        </div>
+
+        <!-- Editing Skills -->
+        <div class="hk-skills__group hk-reveal">
+          <h3 class="hk-skills__group-title">Editing Skills</h3>
+          <div class="hk-skills__grid">
+            <div class="hk-skill-card"><span class="hk-skill-card__icon">🟦</span><p>Canva</p></div>
+            <div class="hk-skill-card"><span class="hk-skill-card__icon">🎬</span><p>CapCut</p></div>
+            <div class="hk-skill-card"><span class="hk-skill-card__icon">📱</span><p>InShot</p></div>
+            <div class="hk-skill-card"><span class="hk-skill-card__icon">📊</span><p>Flourish Studio</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EDUCATION SECTION ===== -->
+    <section class="hk-section hk-education" id="education">
+      <div class="hk-container">
+        <div class="hk-section__head hk-reveal">
+          <span class="hk-section__eyebrow">Education</span>
+          <h2 class="hk-section__title">Learning the craft, one semester at a time.</h2>
+        </div>
+        <div class="hk-education__grid">
+          <article class="hk-edu-card hk-glass hk-reveal">
+            <div class="hk-edu-card__icon">🎓</div>
+            <h3>Bachelor of Journalism &amp; Mass Communication (BJMC)</h3>
+            <p class="hk-edu-card__school">Chandigarh University — First Year (Pursuing)</p>
+            <ul>
+              <li>BJMC Student with 40% Scholarship.</li>
+              <li>Building skills in journalism, social media marketing, public relations, and digital communication.</li>
+              <li>Experienced in campus media, reporting, newsletter designing, and content creation.</li>
+            </ul>
+          </article>
+          <article class="hk-edu-card hk-glass hk-reveal">
+            <div class="hk-edu-card__icon">🏫</div>
+            <h3>Senior Secondary Education (CBSE)</h3>
+            <p class="hk-edu-card__school">BCM School, Sector 32-A, Ludhiana</p>
+            <ul>
+              <li>Studied Mass Media during Classes XI and XII.</li>
+              <li>Passed with First Division.</li>
+              <li>Developed an early passion for media and communication.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE SECTION ===== -->
+    <section class="hk-section hk-experience" id="experience">
+      <div class="hk-container">
+        <div class="hk-section__head hk-reveal">
+          <span class="hk-section__eyebrow">Experience</span>
+          <h2 class="hk-section__title">Hands-on projects &amp; creative practice.</h2>
+        </div>
+        <div class="hk-experience__grid">
+          <article class="hk-exp-card hk-glass hk-reveal">
+            <div class="hk-exp-card__top">
+              <span class="hk-exp-card__icon">📰</span>
+              <h3>In-Charge Designer &amp; Reporter</h3>
+            </div>
+            <p class="hk-exp-card__org">CampusConnect Newsletter — Chandigarh University</p>
+            <ul>
+              <li>Designed multiple editions of the university newsletter.</li>
+              <li>Worked on layout designing, typography, and visual storytelling.</li>
+              <li>Contributed to reporting and content creation.</li>
+            </ul>
+          </article>
+          <article class="hk-exp-card hk-glass hk-reveal">
+            <div class="hk-exp-card__top">
+              <span class="hk-exp-card__icon">📚</span>
+              <h3>Design Projects</h3>
+            </div>
+            <p class="hk-exp-card__org">Sikhi Maarg School, Brampton</p>
+            <ul>
+              <li>Designed educational children's books for Sikhi Maarg School, Brampton.</li>
+              <li>Applied visual design, layout, and storytelling principles.</li>
+            </ul>
+          </article>
+          <article class="hk-exp-card hk-glass hk-reveal">
+            <div class="hk-exp-card__top">
+              <span class="hk-exp-card__icon">📡</span>
+              <h3>Media &amp; Communication Experience</h3>
+            </div>
+            <p class="hk-exp-card__org">Practical activities &amp; media simulations</p>
+            <ul>
+              <li>Developed communication, media handling, and public relations skills.</li>
+              <li>Gained exposure to advertising, branding, storytelling, and audience engagement.</li>
+              <li>Interested in social media marketing, digital communication, PR, and creative media production.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES SECTION ===== -->
+    <section class="hk-section hk-services" id="services">
+      <div class="hk-container">
+        <div class="hk-section__head hk-reveal">
+          <span class="hk-section__eyebrow">What I Can Help With</span>
+          <h2 class="hk-section__title">Services I'm excited to offer.</h2>
+        </div>
+        <div class="hk-services__grid">
+          <article class="hk-service-card hk-reveal"><span class="hk-service-card__icon">🎬</span><h3>Video Editing</h3><p>Crisp, engaging edits for short-form and long-form content.</p></article>
+          <article class="hk-service-card hk-reveal"><span class="hk-service-card__icon">📱</span><h3>Reels &amp; Shorts Editing</h3><p>Scroll-stopping reels designed for reach and retention.</p></article>
+          <article class="hk-service-card hk-reveal"><span class="hk-service-card__icon">▶️</span><h3>YouTube Video Editing</h3><p>Polished edits that keep viewers watching till the end.</p></article>
+          <article class="hk-service-card hk-reveal"><span class="hk-service-card__icon">💬</span><h3>Social Media Management</h3><p>Planning, posting, and growing your social presence.</p></article>
+          <article class="hk-service-card hk-reveal"><span class="hk-service-card__icon">🗺️</span><h3>Content Strategy</h3><p>Clear, creative roadmaps for consistent content.</p></article>
+          <article class="hk-service-card hk-reveal"><span class="hk-service-card__icon">🌟</span><h3>Personal Branding</h3><p>Building a memorable identity across platforms.</p></article>
+          <article class="hk-service-card hk-reveal"><span class="hk-service-card__icon">📸</span><h3>Instagram Management</h3><p>Feed design, reels, stories, and community growth.</p></article>
+          <article class="hk-service-card hk-reveal"><span class="hk-service-card__icon">📅</span><h3>Content Calendar Planning</h3><p>Organized, on-trend content schedules.</p></article>
+          <article class="hk-service-card hk-reveal"><span class="hk-service-card__icon">✨</span><h3>Motion Graphics</h3><p>Simple, eye-catching animated elements.</p></article>
+          <article class="hk-service-card hk-reveal"><span class="hk-service-card__icon">🖼️</span><h3>Thumbnail Design</h3><p>Click-worthy thumbnails that boost views.</p></article>
+          <article class="hk-service-card hk-reveal"><span class="hk-service-card__icon">🎨</span><h3>Brand Content Creation</h3><p>Content that reflects your brand's voice and style.</p></article>
+          <article class="hk-service-card hk-reveal"><span class="hk-service-card__icon">🧭</span><h3>Social Media Consulting</h3><p>Fresh ideas and guidance for growing online.</p></article>
+        </div>
+      </div>
+    </section>
+
+  
+
+    <!-- ===== STATISTICS SECTION ===== -->
+    <section class="hk-section hk-stats" id="stats">
+      <div class="hk-container">
+        <div class="hk-section__head hk-reveal">
+          <span class="hk-section__eyebrow">By the Numbers</span>
+          <h2 class="hk-section__title">Milestones in the making.</h2>
+        </div>
+        <div class="hk-stats__grid">
+          <div class="hk-stat-card hk-glass hk-reveal">
+            <span class="hk-stat-card__num" data-count="15" data-suffix="+">0</span>
+            <p class="hk-stat-card__label">Projects Created</p>
+          </div>
+          <div class="hk-stat-card hk-glass hk-reveal">
+            <span class="hk-stat-card__num" data-count="8" data-suffix="+">0</span>
+            <p class="hk-stat-card__label">Competitions Won</p>
+          </div>
+          <div class="hk-stat-card hk-glass hk-reveal">
+            <span class="hk-stat-card__num" data-count="4" data-suffix="+">0</span>
+            <p class="hk-stat-card__label">Newsletter Editions</p>
+          </div>
+          <div class="hk-stat-card hk-glass hk-reveal">
+            <span class="hk-stat-card__num" data-count="3" data-suffix="">0</span>
+            <p class="hk-stat-card__label">Languages Spoken</p>
+          </div>
+          <div class="hk-stat-card hk-glass hk-reveal">
+            <span class="hk-stat-card__num" data-count="1" data-suffix="">0</span>
+            <p class="hk-stat-card__label">Published Poet</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ACHIEVEMENTS SECTION ===== -->
+    <section class="hk-section hk-achievements" id="achievements">
+      <div class="hk-container">
+        <div class="hk-section__head hk-reveal">
+          <span class="hk-section__eyebrow">Achievements</span>
+          <h2 class="hk-section__title">Wins that fuel my creative journey.</h2>
+        </div>
+        <div class="hk-achievements__grid">
+          <div class="hk-achieve-card hk-glass hk-reveal"><span class="hk-achieve-card__icon">🏆</span><p>Winner of 2 Public Relations (PR) Events</p></div>
+          <div class="hk-achieve-card hk-glass hk-reveal"><span class="hk-achieve-card__icon">🏆</span><p>Winner of 1 Public Relations Competition</p></div>
+          <div class="hk-achieve-card hk-glass hk-reveal"><span class="hk-achieve-card__icon">🏆</span><p>Winner of 1 Ad Mad Competition</p></div>
+          <div class="hk-achieve-card hk-glass hk-reveal"><span class="hk-achieve-card__icon">🏆</span><p>Cluster-Level Project Award for Design Excellence</p></div>
+          <div class="hk-achieve-card hk-glass hk-reveal"><span class="hk-achieve-card__icon">🏆</span><p>Winner of Multiple Mimicry Competitions</p></div>
+          <div class="hk-achieve-card hk-glass hk-reveal"><span class="hk-achieve-card__icon">🏆</span><p>Winner of Multiple Poetry Competitions</p></div>
+          <div class="hk-achieve-card hk-glass hk-reveal"><span class="hk-achieve-card__icon">🏆</span><p>Winner of Anchoring Competitions</p></div>
+          <div class="hk-achieve-card hk-glass hk-reveal"><span class="hk-achieve-card__icon">📖</span><p>Published Poet — Featured in <em>Fragments of Hope</em></p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WHY CHOOSE ME SECTION ===== -->
+    <section class="hk-section hk-why" id="why">
+      <div class="hk-container">
+        <div class="hk-section__head hk-reveal">
+          <span class="hk-section__eyebrow">Why Work With Me</span>
+          <h2 class="hk-section__title">Curious, dedicated, and always learning.</h2>
+        </div>
+        <p class="hk-why__intro hk-reveal">
+          I believe every great editor starts by learning, practicing, and staying curious.
+          I enjoy learning new skills, adapt quickly to feedback, and am always willing to
+          put in the effort to improve. I have experience creating content and editing reels
+          using tools like InShot, Canva, and CapCut, which has helped me understand visual
+          storytelling, video pacing, audience engagement, and social media trends.
+        </p>
+        <div class="hk-why__grid">
+          <div class="hk-why-card hk-reveal"><span class="hk-why-card__icon">🎨</span><h3>Creativity</h3><p>Fresh, original ideas for every project.</p></div>
+          <div class="hk-why-card hk-reveal"><span class="hk-why-card__icon">💪</span><h3>Dedication</h3><p>Committed to putting in the effort.</p></div>
+          <div class="hk-why-card hk-reveal"><span class="hk-why-card__icon">⏰</span><h3>Meeting Deadlines</h3><p>Reliable and on-time delivery.</p></div>
+          <div class="hk-why-card hk-reveal"><span class="hk-why-card__icon">📚</span><h3>Continuous Learning</h3><p>Always growing and improving.</p></div>
+          <div class="hk-why-card hk-reveal"><span class="hk-why-card__icon">😊</span><h3>Positive Attitude</h3><p>Enthusiastic and easy to work with.</p></div>
+          <div class="hk-why-card hk-reveal"><span class="hk-why-card__icon">💡</span><h3>Fresh Ideas</h3><p>Bringing new perspectives to content.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROCESS SECTION ===== -->
+    <section class="hk-section hk-process" id="process">
+      <div class="hk-container">
+        <div class="hk-section__head hk-reveal">
+          <span class="hk-section__eyebrow">My Process</span>
+          <h2 class="hk-section__title">How I bring ideas to life.</h2>
+        </div>
+        <div class="hk-process__timeline">
+          <div class="hk-process__step hk-reveal"><span class="hk-process__num">1</span><span class="hk-process__icon">🔍</span><h3>Discovery</h3><p>Understanding your story and goals.</p></div>
+          <div class="hk-process__step hk-reveal"><span class="hk-process__num">2</span><span class="hk-process__icon">🗺️</span><h3>Strategy</h3><p>Planning the creative direction.</p></div>
+          <div class="hk-process__step hk-reveal"><span class="hk-process__num">3</span><span class="hk-process__icon">📅</span><h3>Content Planning</h3><p>Structuring the content calendar.</p></div>
+          <div class="hk-process__step hk-reveal"><span class="hk-process__num">4</span><span class="hk-process__icon">🎬</span><h3>Creation</h3><p>Bringing ideas to life.</p></div>
+          <div class="hk-process__step hk-reveal"><span class="hk-process__num">5</span><span class="hk-process__icon">✂️</span><h3>Editing</h3><p>Polishing for maximum impact.</p></div>
+          <div class="hk-process__step hk-reveal"><span class="hk-process__num">6</span><span class="hk-process__icon">🚀</span><h3>Publishing &amp; Optimization</h3><p>Sharing and refining for growth.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== LANGUAGES SECTION ===== -->
+    <section class="hk-section hk-languages" id="languages">
+      <div class="hk-container">
+        <div class="hk-section__head hk-reveal">
+          <span class="hk-section__eyebrow">Languages</span>
+          <h2 class="hk-section__title">Communicating in three languages.</h2>
+        </div>
+        <div class="hk-languages__grid">
+          <div class="hk-lang-card hk-glass hk-reveal"><span class="hk-lang-card__flag">🇬🇧</span><h3>English</h3><p>Fluent</p></div>
+          <div class="hk-lang-card hk-glass hk-reveal"><span class="hk-lang-card__flag">🇮🇳</span><h3>Hindi</h3><p>Fluent</p></div>
+          <div class="hk-lang-card hk-glass hk-reveal"><span class="hk-lang-card__flag">🪯</span><h3>Punjabi</h3><p>Fluent</p></div>
+        </div>
+      </div>
+    </section>
+
+ 
+
+    <!-- ===== FAQ SECTION ===== -->
+    <section class="hk-section hk-faq" id="faq">
+      <div class="hk-container hk-faq__container">
+        <div class="hk-section__head hk-reveal">
+          <span class="hk-section__eyebrow">FAQ</span>
+          <h2 class="hk-section__title">Questions, answered.</h2>
+        </div>
+        <div class="hk-faq__list">
+          <div class="hk-faq__item hk-reveal">
+            <button class="hk-faq__question" aria-expanded="false">What types of videos do you edit?<span class="hk-faq__icon"></span></button>
+            <div class="hk-faq__answer"><p>I edit short-form content like reels and shorts, as well as longer videos for YouTube and social media, using tools like CapCut, InShot, and Canva.</p></div>
+          </div>
+          <div class="hk-faq__item hk-reveal">
+            <button class="hk-faq__question" aria-expanded="false">Do you manage social media accounts?<span class="hk-faq__icon"></span></button>
+            <div class="hk-faq__answer"><p>Yes! I can help with Instagram management, content planning, feed design, and community engagement as part of my social media services.</p></div>
+          </div>
+          <div class="hk-faq__item hk-reveal">
+            <button class="hk-faq__question" aria-expanded="false">Can you create content strategies?<span class="hk-faq__icon"></span></button>
+            <div class="hk-faq__answer"><p>Absolutely. I enjoy building content calendars and creative strategies that align with trends and brand goals.</p></div>
+          </div>
+          <div class="hk-faq__item hk-reveal">
+            <button class="hk-faq__question" aria-expanded="false">How long does editing take?<span class="hk-faq__icon"></span></button>
+            <div class="hk-faq__answer"><p>Short-form reels usually take 1–2 days, while longer videos may take 3–5 days depending on complexity. I always confirm timelines upfront.</p></div>
+          </div>
+          <div class="hk-faq__item hk-reveal">
+            <button class="hk-faq__question" aria-expanded="false">Do you work with businesses and creators?<span class="hk-faq__icon"></span></button>
+            <div class="hk-faq__answer"><p>Yes, I'm open to collaborating with both businesses and individual creators. I'm eager to learn and contribute to real-world projects.</p></div>
+          </div>
+          <div class="hk-faq__item hk-reveal">
+            <button class="hk-faq__question" aria-expanded="false">Can you create monthly content plans?<span class="hk-faq__icon"></span></button>
+            <div class="hk-faq__answer"><p>Definitely. I can design a monthly content calendar with post ideas, captions, and a posting schedule tailored to your goals.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA SECTION ===== -->
+    <section class="hk-section hk-cta-section" id="cta">
+      <div class="hk-container">
+        <div class="hk-cta hk-glass hk-reveal">
+          <h2 class="hk-cta__title">Ready to Create Something Great?</h2>
+          <p class="hk-cta__text">Let's create content that grows your audience and tells your story.</p>
+          <a href="#contact" class="hk-btn hk-btn--primary hk-btn--large hk-magnetic">Let's Work Together</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="hk-section hk-contact" id="contact">
+      <div class="hk-container">
+        <div class="hk-section__head hk-reveal">
+          <span class="hk-section__eyebrow">Get in Touch</span>
+          <h2 class="hk-section__title">Let's connect &amp; create together.</h2>
+        </div>
+        <div class="hk-contact__grid">
+
+          <!-- Left: info -->
+          <div class="hk-contact__info hk-reveal">
+            <p class="hk-contact__intro">
+              I'm always excited to collaborate, learn, and grow. Whether you have a project
+              in mind, a question, or just want to say hi, I'd love to hear from you.
+            </p>
+            <ul class="hk-contact__list">
+              <li>
+                <span class="hk-contact__icon">✉️</span>
+                <div><strong>Email</strong><a href="mailto:hargunkaur6687@gmail.com">hargunkaur6687@gmail.com</a></div>
+              </li>
+              <li>
+                <span class="hk-contact__icon">📍</span>
+                <div><strong>Location</strong><span>Ludhiana, Punjab, India</span></div>
+              </li>
+              <li>
+                <span class="hk-contact__icon">📸</span>
+                <div><strong>Instagram</strong><a href="https://www.instagram.com/voiceofgunn" target="_blank" rel="noopener">@voiceofgunn</a></div>
+              </li>
+            </ul>
+            <div class="hk-contact__socials">
+              <a href="https://www.instagram.com/voiceofgunn" target="_blank" rel="noopener" class="hk-social-btn hk-magnetic" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+              </a>
+              <a href="mailto:hargunkaur6687@gmail.com" class="hk-social-btn hk-magnetic" aria-label="Email">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 6l10 7L22 6"/></svg>
+              </a>
+              <a href="#contact" class="hk-social-btn hk-magnetic" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="3"/><path d="M7 10v7M7 7v.01M12 17v-4a2 2 0 014 0v4M12 17v-7"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: form -->
+          <form class="hk-contact__form hk-glass hk-reveal" id="hkContactForm" novalidate>
+            <div class="hk-form__row">
+              <div class="hk-form__field">
+                <label for="hkName">Full Name</label>
+                <input type="text" id="hkName" name="name" placeholder="Your name" required />
+                <span class="hk-form__error" data-for="hkName"></span>
+              </div>
+              <div class="hk-form__field">
+                <label for="hkEmail">Email Address</label>
+                <input type="email" id="hkEmail" name="email" placeholder="you@example.com" required />
+                <span class="hk-form__error" data-for="hkEmail"></span>
+              </div>
+            </div>
+            
+
+            <div class="hk-form__field">
+              <label for="hkMessage">Message</label>
+              <textarea id="hkMessage" name="message" rows="4" placeholder="Tell me about your project…" required></textarea>
+              <span class="hk-form__error" data-for="hkMessage"></span>
+            </div>
+            <button type="submit" class="hk-btn hk-btn--primary hk-btn--full hk-magnetic" id="hkSubmitBtn">
+              <span class="hk-btn__text">Send Message</span>
+              <span class="hk-btn__loader"></span>
+            </button>
+            <p class="hk-form__success" id="hkFormSuccess">Thank you! Your message has been sent. I'll get back to you soon. ✨</p>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="hk-footer">
+    <div class="hk-container hk-footer__inner">
+      <div class="hk-footer__brand">
+        <span class="hk-footer__logo">HK</span>
+        <div>
+          <strong>Hargun Kaur</strong>
+          <p>Content Creator | Video Editor | Social Media Enthusiast</p>
+        </div>
+      </div>
+      <div class="hk-footer__socials">
+        <a href="https://www.instagram.com/voiceofgunn" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="mailto:hargunkaur6687@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 6l10 7L22 6"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hk-container hk-footer__bottom">
+      <p>&copy; <span id="hkYear">2026</span> Hargun Kaur. All Rights Reserved.</p>
+      <p class="hk-footer__tagline">Creating Stories That Inspire &amp; Engage.</p>
+    </div>
+  </footer>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button class="hk-backtop" id="hkBackTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <!-- ===== VIDEO LIGHTBOX ===== -->
+  <div class="hk-lightbox" id="hkLightbox">
+    <button class="hk-lightbox__close" id="hkLightboxClose" aria-label="Close video">&times;</button>
+    <div class="hk-lightbox__frame" id="hkLightboxFrame"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<style>
+    /* ============================================================
+   HARGUN KAUR — Portfolio Stylesheet
+   Light, premium, soft-blue theme.
+   All classes prefixed with "hk-" to avoid WordPress conflicts.
+   ============================================================ */
+
+/* ===== CSS VARIABLES / DESIGN TOKENS ===== */
+:root {
+  /* Color palette */
+  --hk-blue: #4F8CFF;
+  --hk-sky: #DDEBFF;
+  --hk-soft: #EEF5FF;
+  --hk-white: #FFFFFF;
+  --hk-gray: #F7F9FC;
+  --hk-navy: #1E2A3B;
+  --hk-navy-light: #3A4A5E;
+  --hk-navy-muted: #6B7A8F;
+  --hk-border: rgba(79, 140, 255, 0.14);
+  --hk-border-soft: rgba(30, 42, 59, 0.08);
+
+  /* Gradients */
+  --hk-gradient: linear-gradient(135deg, #4F8CFF 0%, #7BA8FF 50%, #A8C5FF 100%);
+  --hk-gradient-soft: linear-gradient(135deg, #EEF5FF 0%, #DDEBFF 100%);
+  --hk-gradient-text: linear-gradient(135deg, #4F8CFF, #1E2A3B);
+
+  /* Shadows */
+  --hk-shadow-sm: 0 2px 8px rgba(30, 42, 59, 0.06);
+  --hk-shadow: 0 8px 30px rgba(30, 42, 59, 0.08);
+  --hk-shadow-lg: 0 20px 60px rgba(30, 42, 59, 0.12);
+  --hk-shadow-blue: 0 12px 36px rgba(79, 140, 255, 0.25);
+
+  /* Glass */
+  --hk-glass-bg: rgba(255, 255, 255, 0.65);
+  --hk-glass-border: rgba(255, 255, 255, 0.6);
+  --hk-glass-blur: 16px;
+
+  /* Typography */
+  --hk-font-head: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --hk-font-body: 'Inter', system-ui, sans-serif;
+
+  /* Layout */
+  --hk-container: 1200px;
+  --hk-radius: 20px;
+  --hk-radius-sm: 12px;
+  --hk-radius-lg: 28px;
+  --hk-transition: 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  --hk-transition-fast: 0.25s ease;
+}
+
+/* ===== RESET ===== */
+*,
+*::before,
+*::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+body {
+  font-family: var(--hk-font-body);
+  background: var(--hk-gray);
+  color: var(--hk-navy);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; }
+ul { list-style: none; }
+
+/* ===== TYPOGRAPHY ===== */
+h1, h2, h3, h4 { font-family: var(--hk-font-head); line-height: 1.2; color: var(--hk-navy); }
+
+/* ===== LAYOUT HELPERS ===== */
+.hk-container { max-width: var(--hk-container); margin: 0 auto; padding: 0 24px; }
+
+.hk-section { padding: 100px 0; position: relative; }
+.hk-section__head { text-align: center; max-width: 640px; margin: 0 auto 56px; }
+.hk-section__eyebrow {
+  display: inline-block;
+  font-family: var(--hk-font-head);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--hk-blue);
+  background: var(--hk-soft);
+  padding: 6px 16px;
+  border-radius: 100px;
+  margin-bottom: 16px;
+}
+.hk-section__title { font-size: clamp(1.7rem, 4vw, 2.6rem); font-weight: 800; }
+
+.hk-gradient-text {
+  background: var(--hk-gradient-text);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hk-glass {
+  background: var(--hk-glass-bg);
+  backdrop-filter: blur(var(--hk-glass-blur));
+  -webkit-backdrop-filter: blur(var(--hk-glass-blur));
+  border: 1px solid var(--hk-glass-border);
+  box-shadow: var(--hk-shadow);
+}
+
+/* ===== BUTTONS ===== */
+.hk-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--hk-font-head);
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 14px 28px;
+  border-radius: 100px;
+  transition: all var(--hk-transition);
+  position: relative;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.hk-btn--primary {
+  background: var(--hk-gradient);
+  color: #fff;
+  box-shadow: var(--hk-shadow-blue);
+}
+.hk-btn--primary:hover { transform: translateY(-3px); box-shadow: 0 16px 44px rgba(79, 140, 255, 0.35); }
+.hk-btn--ghost {
+  background: rgba(255, 255, 255, 0.7);
+  color: var(--hk-navy);
+  border: 1.5px solid var(--hk-border);
+  backdrop-filter: blur(8px);
+}
+.hk-btn--ghost:hover { background: #fff; border-color: var(--hk-blue); color: var(--hk-blue); transform: translateY(-3px); }
+.hk-btn--small { padding: 10px 22px; font-size: 0.88rem; }
+.hk-btn--large { padding: 18px 40px; font-size: 1.05rem; }
+.hk-btn--full { width: 100%; }
+
+.hk-btn__loader {
+  display: none;
+  width: 18px; height: 18px;
+  border: 2px solid rgba(255,255,255,0.4);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: hk-spin 0.7s linear infinite;
+}
+.hk-btn--loading .hk-btn__text { opacity: 0.4; }
+.hk-btn--loading .hk-btn__loader { display: inline-block; }
+
+@keyframes hk-spin { to { transform: rotate(360deg); } }
+
+.hk-link-btn {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--hk-font-head);
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: var(--hk-blue);
+  padding: 8px 0;
+  transition: gap var(--hk-transition-fast);
+  gap: 4px;
+}
+.hk-link-btn::after { content: "→"; transition: transform var(--hk-transition-fast); }
+.hk-link-btn:hover { gap: 8px; }
+.hk-link-btn:hover::after { transform: translateX(3px); }
+.hk-link-btn--alt { color: var(--hk-navy); }
+
+/* ===== PAGE LOADER ===== */
+.hk-loader {
+  position: fixed; inset: 0;
+  background: var(--hk-gray);
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  transition: opacity 0.6s ease, visibility 0.6s ease;
+}
+.hk-loader--hidden { opacity: 0; visibility: hidden; }
+.hk-loader__spinner {
+  width: 48px; height: 48px;
+  border: 3px solid var(--hk-sky);
+  border-top-color: var(--hk-blue);
+  border-radius: 50%;
+  animation: hk-spin 0.8s linear infinite;
+}
+.hk-loader__text { font-family: var(--hk-font-head); font-weight: 600; color: var(--hk-navy-muted); font-size: 0.9rem; }
+
+/* ===== SCROLL PROGRESS ===== */
+.hk-scroll-progress {
+  position: fixed; top: 0; left: 0;
+  height: 3px; width: 0%;
+  background: var(--hk-gradient);
+  z-index: 1000;
+  transition: width 0.1s linear;
+}
+
+/* ===== INTERACTIVE CURSOR ===== */
+.hk-cursor, .hk-cursor-dot {
+  position: fixed; top: 0; left: 0;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9998;
+  mix-blend-mode: difference;
+  transition: transform 0.15s ease, width 0.3s ease, height 0.3s ease, opacity 0.3s ease;
+}
+.hk-cursor {
+  width: 36px; height: 36px;
+  border: 2px solid rgba(79, 140, 255, 0.6);
+  transform: translate(-50%, -50%);
+}
+.hk-cursor-dot {
+  width: 6px; height: 6px;
+  background: var(--hk-blue);
+  transform: translate(-50%, -50%);
+}
+.hk-cursor--hover { width: 56px; height: 56px; border-color: rgba(79, 140, 255, 0.9); }
+@media (max-width: 1024px) { .hk-cursor, .hk-cursor-dot { display: none; } }
+
+/* ===== FLOATING BACKGROUND BLOBS ===== */
+.hk-blobs { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.hk-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.5;
+  animation: hk-float 18s ease-in-out infinite;
+}
+.hk-blob--1 { width: 480px; height: 480px; background: var(--hk-sky); top: -120px; left: -100px; }
+.hk-blob--2 { width: 380px; height: 380px; background: #C8DBFF; bottom: -80px; right: -60px; animation-delay: -6s; }
+.hk-blob--3 { width: 300px; height: 300px; background: var(--hk-soft); top: 40%; left: 50%; animation-delay: -12s; }
+@keyframes hk-float {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(40px, -30px) scale(1.08); }
+  66% { transform: translate(-30px, 40px) scale(0.95); }
+}
+
+/* ===== NAVIGATION ===== */
+.hk-nav {
+  position: fixed; top: 0; left: 0; right: 0;
+  z-index: 900;
+  transition: all var(--hk-transition);
+  padding: 18px 0;
+}
+.hk-nav--scrolled {
+  padding: 10px 0;
+  background: var(--hk-glass-bg);
+  backdrop-filter: blur(var(--hk-glass-blur));
+  -webkit-backdrop-filter: blur(var(--hk-glass-blur));
+  border-bottom: 1px solid var(--hk-glass-border);
+  box-shadow: var(--hk-shadow-sm);
+}
+.hk-nav__inner {
+  max-width: var(--hk-container);
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.hk-nav__logo { display: flex; align-items: center; gap: 10px; }
+.hk-nav__logo-mark {
+  font-family: var(--hk-font-head);
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: #fff;
+  background: var(--hk-gradient);
+  width: 40px; height: 40px;
+  border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: var(--hk-shadow-blue);
+}
+.hk-nav__logo-text { font-family: var(--hk-font-head); font-weight: 700; font-size: 1.05rem; }
+.hk-nav__menu { display: flex; gap: 4px; }
+.hk-nav__link {
+  font-family: var(--hk-font-head);
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: var(--hk-navy-light);
+  padding: 8px 14px;
+  border-radius: 100px;
+  transition: all var(--hk-transition-fast);
+  position: relative;
+}
+.hk-nav__link:hover { color: var(--hk-blue); background: var(--hk-soft); }
+.hk-nav__link--active { color: var(--hk-blue); background: var(--hk-soft); }
+.hk-nav__cta { flex-shrink: 0; }
+.hk-nav__toggle { display: none; flex-direction: column; gap: 5px; padding: 8px; }
+.hk-nav__toggle span {
+  width: 24px; height: 2px; background: var(--hk-navy);
+  border-radius: 2px; transition: all var(--hk-transition-fast);
+}
+.hk-nav__toggle--open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.hk-nav__toggle--open span:nth-child(2) { opacity: 0; }
+.hk-nav__toggle--open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* ===== HERO ===== */
+.hk-hero { padding: 140px 0 80px; position: relative; }
+.hk-hero__grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 60px;
+  align-items: center;
+}
+.hk-hero__eyebrow {
+  display: inline-block;
+  font-family: var(--hk-font-head);
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--hk-blue);
+  background: var(--hk-soft);
+  padding: 8px 18px;
+  border-radius: 100px;
+  margin-bottom: 24px;
+}
+.hk-hero__title {
+  font-size: clamp(2.2rem, 5.5vw, 3.8rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 24px;
+}
+.hk-hero__subtitle {
+  font-size: 1.1rem;
+  color: var(--hk-navy-muted);
+  max-width: 520px;
+  margin-bottom: 32px;
+}
+.hk-hero__actions { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 40px; }
+.hk-hero__meta { display: flex; gap: 40px; flex-wrap: wrap; }
+.hk-hero__meta-item { display: flex; flex-direction: column; gap: 2px; }
+.hk-hero__meta-item strong { font-family: var(--hk-font-head); font-size: 0.8rem; color: var(--hk-navy-muted); text-transform: uppercase; letter-spacing: 0.05em; }
+.hk-hero__meta-item span { font-family: var(--hk-font-head); font-weight: 600; font-size: 0.95rem; }
+
+.hk-hero__right { display: flex; justify-content: center; }
+.hk-hero__visual { position: relative; width: 100%; max-width: 420px; }
+.hk-hero__photo-wrap {
+  position: relative;
+  border-radius: var(--hk-radius-lg);
+  overflow: hidden;
+  box-shadow: var(--hk-shadow-lg);
+  aspect-ratio: 4/5;
+}
+.hk-hero__photo { width: 100%; height: 100%; object-fit: cover; }
+.hk-hero__photo-glow {
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, transparent 60%, rgba(79, 140, 255, 0.15));
+  pointer-events: none;
+}
+
+.hk-badge {
+  position: absolute;
+  font-family: var(--hk-font-head);
+  font-weight: 600;
+  font-size: 0.82rem;
+  color: var(--hk-navy);
+  background: var(--hk-glass-bg);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--hk-glass-border);
+  padding: 8px 16px;
+  border-radius: 100px;
+  box-shadow: var(--hk-shadow-sm);
+  white-space: nowrap;
+  animation: hk-badge-float 6s ease-in-out infinite;
+}
+.hk-badge--1 { top: 8%; left: -8%; animation-delay: 0s; }
+.hk-badge--2 { top: 22%; right: -10%; animation-delay: -1s; }
+.hk-badge--3 { top: 48%; left: -12%; animation-delay: -2s; }
+.hk-badge--4 { bottom: 28%; right: -6%; animation-delay: -3s; }
+.hk-badge--5 { bottom: 12%; left: -4%; animation-delay: -4s; }
+.hk-badge--6 { bottom: -2%; right: 8%; animation-delay: -5s; }
+@keyframes hk-badge-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+.hk-hero__scroll {
+  display: block;
+  width: 26px; height: 44px;
+  border: 2px solid var(--hk-border);
+  border-radius: 100px;
+  margin: 60px auto 0;
+  position: relative;
+}
+.hk-hero__scroll span {
+  position: absolute;
+  top: 8px; left: 50%;
+  width: 4px; height: 8px;
+  background: var(--hk-blue);
+  border-radius: 4px;
+  transform: translateX(-50%);
+  animation: hk-scroll-dot 1.8s ease-in-out infinite;
+}
+@keyframes hk-scroll-dot {
+  0% { opacity: 0; transform: translate(-50%, 0); }
+  30% { opacity: 1; }
+  100% { opacity: 0; transform: translate(-50%, 16px); }
+}
+
+/* ===== ABOUT ===== */
+.hk-about__grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 48px; align-items: start; }
+.hk-about__text p { margin-bottom: 18px; color: var(--hk-navy-light); font-size: 1.02rem; }
+.hk-about__text strong { color: var(--hk-navy); }
+.hk-about__tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.hk-about__tags span {
+  font-family: var(--hk-font-head);
+  font-weight: 600;
+  font-size: 0.82rem;
+  color: var(--hk-blue);
+  background: var(--hk-soft);
+  padding: 8px 16px;
+  border-radius: 100px;
+}
+.hk-about__card { border-radius: var(--hk-radius); padding: 32px; }
+.hk-about__card h3 { font-size: 1.2rem; margin-bottom: 20px; }
+.hk-about__list li {
+  display: flex; justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--hk-border-soft);
+  font-size: 0.92rem;
+}
+.hk-about__list li:last-child { border-bottom: none; }
+.hk-about__list span { color: var(--hk-navy-muted); }
+.hk-about__list strong { font-family: var(--hk-font-head); }
+
+/* ===== SKILLS ===== */
+.hk-skills { background: linear-gradient(180deg, var(--hk-gray) 0%, var(--hk-soft) 100%); }
+.hk-skills__group { margin-bottom: 48px; }
+.hk-skills__group-title {
+  font-size: 1.3rem; font-weight: 700;
+  margin-bottom: 24px;
+  display: flex; align-items: center; gap: 12px;
+}
+.hk-skills__group-title::before {
+  content: ""; width: 4px; height: 24px;
+  background: var(--hk-gradient); border-radius: 4px;
+}
+.hk-skills__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 16px; }
+.hk-skill-card {
+  background: var(--hk-white);
+  border: 1px solid var(--hk-border-soft);
+  border-radius: var(--hk-radius-sm);
+  padding: 24px 16px;
+  text-align: center;
+  transition: all var(--hk-transition);
+  cursor: default;
+}
+.hk-skill-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--hk-shadow);
+  border-color: var(--hk-border);
+}
+.hk-skill-card__icon { font-size: 1.8rem; display: block; margin-bottom: 10px; transition: transform var(--hk-transition); }
+.hk-skill-card:hover .hk-skill-card__icon { transform: scale(1.2) rotate(5deg); }
+.hk-skill-card p { font-family: var(--hk-font-head); font-weight: 600; font-size: 0.88rem; }
+
+/* ===== EDUCATION ===== */
+.hk-education__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.hk-edu-card { border-radius: var(--hk-radius); padding: 36px; transition: transform var(--hk-transition); }
+.hk-edu-card:hover { transform: translateY(-6px); }
+.hk-edu-card__icon { font-size: 2.2rem; margin-bottom: 16px; }
+.hk-edu-card h3 { font-size: 1.25rem; margin-bottom: 8px; }
+.hk-edu-card__school { color: var(--hk-blue); font-weight: 600; font-size: 0.92rem; margin-bottom: 18px; }
+.hk-edu-card ul li { position: relative; padding-left: 22px; margin-bottom: 10px; color: var(--hk-navy-light); font-size: 0.95rem; }
+.hk-edu-card ul li::before { content: "▹"; position: absolute; left: 0; color: var(--hk-blue); }
+
+/* ===== EXPERIENCE ===== */
+.hk-experience__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.hk-exp-card { border-radius: var(--hk-radius); padding: 32px; transition: transform var(--hk-transition); }
+.hk-exp-card:hover { transform: translateY(-6px); }
+.hk-exp-card__top { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+.hk-exp-card__icon { font-size: 1.8rem; }
+.hk-exp-card__top h3 { font-size: 1.1rem; }
+.hk-exp-card__org { color: var(--hk-blue); font-weight: 600; font-size: 0.88rem; margin-bottom: 16px; }
+.hk-exp-card ul li { position: relative; padding-left: 20px; margin-bottom: 8px; color: var(--hk-navy-light); font-size: 0.92rem; }
+.hk-exp-card ul li::before { content: "•"; position: absolute; left: 4px; color: var(--hk-blue); font-weight: bold; }
+
+/* ===== SERVICES ===== */
+.hk-services { background: var(--hk-soft); }
+.hk-services__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; }
+.hk-service-card {
+  background: var(--hk-white);
+  border: 1px solid var(--hk-border-soft);
+  border-radius: var(--hk-radius);
+  padding: 32px 24px;
+  transition: all var(--hk-transition);
+  position: relative;
+  overflow: hidden;
+}
+.hk-service-card::before {
+  content: ""; position: absolute; inset: 0;
+  background: var(--hk-gradient-soft);
+  opacity: 0; transition: opacity var(--hk-transition);
+}
+.hk-service-card:hover { transform: translateY(-8px); box-shadow: var(--hk-shadow-lg); border-color: var(--hk-border); }
+.hk-service-card:hover::before { opacity: 0.5; }
+.hk-service-card > * { position: relative; z-index: 1; }
+.hk-service-card__icon {
+  font-size: 2rem;
+  display: inline-flex;
+  align-items: center; justify-content: center;
+  width: 56px; height: 56px;
+  background: var(--hk-soft);
+  border-radius: 16px;
+  margin-bottom: 18px;
+  transition: transform var(--hk-transition);
+}
+.hk-service-card:hover .hk-service-card__icon { transform: scale(1.1) rotate(-5deg); }
+.hk-service-card h3 { font-size: 1.1rem; margin-bottom: 8px; }
+.hk-service-card p { color: var(--hk-navy-muted); font-size: 0.9rem; }
+
+/* ===== PORTFOLIO ===== */
+.hk-portfolio__grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
+.hk-portfolio-card {
+  background: var(--hk-white);
+  border-radius: var(--hk-radius-lg);
+  overflow: hidden;
+  box-shadow: var(--hk-shadow);
+  transition: all var(--hk-transition);
+}
+.hk-portfolio-card:hover { transform: translateY(-8px); box-shadow: var(--hk-shadow-lg); }
+.hk-portfolio-card__media { position: relative; aspect-ratio: 16/10; overflow: hidden; }
+.hk-portfolio-card__media img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
+.hk-portfolio-card:hover .hk-portfolio-card__media img { transform: scale(1.08); }
+.hk-portfolio-card__overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, transparent 40%, rgba(30, 42, 59, 0.5));
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; transition: opacity var(--hk-transition);
+}
+.hk-portfolio-card:hover .hk-portfolio-card__overlay { opacity: 1; }
+.hk-portfolio-card__play {
+  width: 56px; height: 56px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 50%;
+  font-size: 1.2rem;
+  color: var(--hk-blue);
+  display: flex; align-items: center; justify-content: center;
+  transform: scale(0.7); transition: transform var(--hk-transition);
+}
+.hk-portfolio-card:hover .hk-portfolio-card__play { transform: scale(1); }
+.hk-portfolio-card__body { padding: 24px; }
+.hk-portfolio-card__body h3 { font-size: 1.2rem; margin-bottom: 8px; }
+.hk-portfolio-card__body p { color: var(--hk-navy-muted); font-size: 0.92rem; margin-bottom: 14px; }
+.hk-portfolio-card__tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.hk-portfolio-card__tags span {
+  font-family: var(--hk-font-head);
+  font-size: 0.76rem; font-weight: 600;
+  color: var(--hk-blue);
+  background: var(--hk-soft);
+  padding: 5px 12px; border-radius: 100px;
+}
+.hk-portfolio-card__actions { display: flex; gap: 20px; }
+
+/* ===== STATS ===== */
+.hk-stats { background: var(--hk-gradient-soft); }
+.hk-stats__grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; }
+.hk-stat-card { text-align: center; padding: 36px 20px; border-radius: var(--hk-radius); transition: transform var(--hk-transition); }
+.hk-stat-card:hover { transform: translateY(-6px); }
+.hk-stat-card__num {
+  font-family: var(--hk-font-head);
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 800;
+  background: var(--hk-gradient-text);
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: block;
+}
+.hk-stat-card__label { font-family: var(--hk-font-head); font-weight: 600; font-size: 0.88rem; color: var(--hk-navy-muted); margin-top: 6px; }
+
+/* ===== ACHIEVEMENTS ===== */
+.hk-achievements__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.hk-achieve-card {
+  padding: 28px 20px;
+  border-radius: var(--hk-radius);
+  text-align: center;
+  transition: all var(--hk-transition);
+}
+.hk-achieve-card:hover { transform: translateY(-6px) scale(1.02); box-shadow: var(--hk-shadow-lg); }
+.hk-achieve-card__icon { font-size: 2rem; display: block; margin-bottom: 12px; }
+.hk-achieve-card p { font-family: var(--hk-font-head); font-weight: 600; font-size: 0.9rem; line-height: 1.4; }
+
+/* ===== WHY CHOOSE ME ===== */
+.hk-why { background: var(--hk-soft); }
+.hk-why__intro { max-width: 760px; margin: 0 auto 48px; text-align: center; color: var(--hk-navy-light); font-size: 1.02rem; }
+.hk-why__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.hk-why-card {
+  background: var(--hk-white);
+  border: 1px solid var(--hk-border-soft);
+  border-radius: var(--hk-radius);
+  padding: 32px 24px;
+  transition: all var(--hk-transition);
+}
+.hk-why-card:hover { transform: translateY(-6px); box-shadow: var(--hk-shadow); border-color: var(--hk-border); }
+.hk-why-card__icon { font-size: 1.8rem; display: block; margin-bottom: 14px; }
+.hk-why-card h3 { font-size: 1.1rem; margin-bottom: 6px; }
+.hk-why-card p { color: var(--hk-navy-muted); font-size: 0.9rem; }
+
+/* ===== PROCESS ===== */
+.hk-process__timeline {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 16px;
+  position: relative;
+}
+.hk-process__timeline::before {
+  content: ""; position: absolute;
+  top: 40px; left: 5%; right: 5%;
+  height: 2px;
+  background: linear-gradient(90deg, var(--hk-sky), var(--hk-blue), var(--hk-sky));
+  z-index: 0;
+}
+.hk-process__step { text-align: center; position: relative; z-index: 1; }
+.hk-process__num {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 32px; height: 32px;
+  font-family: var(--hk-font-head); font-weight: 700; font-size: 0.85rem;
+  color: var(--hk-blue);
+  background: var(--hk-white);
+  border: 2px solid var(--hk-border);
+  border-radius: 50%;
+  margin-bottom: 12px;
+}
+.hk-process__icon { font-size: 1.6rem; display: block; margin-bottom: 10px; }
+.hk-process__step h3 { font-size: 0.98rem; margin-bottom: 4px; }
+.hk-process__step p { font-size: 0.82rem; color: var(--hk-navy-muted); }
+
+/* ===== LANGUAGES ===== */
+.hk-languages__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; max-width: 720px; margin: 0 auto; }
+.hk-lang-card { text-align: center; padding: 36px 24px; border-radius: var(--hk-radius); transition: transform var(--hk-transition); }
+.hk-lang-card:hover { transform: translateY(-6px); }
+.hk-lang-card__flag { font-size: 2.4rem; display: block; margin-bottom: 12px; }
+.hk-lang-card h3 { font-size: 1.2rem; margin-bottom: 4px; }
+.hk-lang-card p { color: var(--hk-blue); font-weight: 600; font-size: 0.9rem; }
+
+/* ===== TESTIMONIALS ===== */
+.hk-testimonials__slider { overflow: hidden; }
+.hk-testimonials__track { display: flex; gap: 24px; transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1); }
+.hk-testimonial-card {
+  flex: 0 0 calc(33.333% - 16px);
+  padding: 32px;
+  border-radius: var(--hk-radius);
+  display: flex; flex-direction: column;
+}
+.hk-testimonial-card__stars { color: #FFB400; font-size: 1.1rem; letter-spacing: 2px; margin-bottom: 16px; }
+.hk-testimonial-card p { color: var(--hk-navy-light); font-size: 0.98rem; margin-bottom: 24px; flex: 1; }
+.hk-testimonial-card__person { display: flex; align-items: center; gap: 14px; }
+.hk-testimonial-card__person img { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; }
+.hk-testimonial-card__person strong { display: block; font-family: var(--hk-font-head); font-size: 0.95rem; }
+.hk-testimonial-card__person span { font-size: 0.82rem; color: var(--hk-navy-muted); }
+.hk-testimonials__controls { display: flex; align-items: center; justify-content: center; gap: 20px; margin-top: 36px; }
+.hk-testimonials__btn {
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  background: var(--hk-white);
+  border: 1px solid var(--hk-border);
+  font-size: 1.4rem; color: var(--hk-navy);
+  display: flex; align-items: center; justify-content: center;
+  transition: all var(--hk-transition-fast);
+}
+.hk-testimonials__btn:hover { background: var(--hk-blue); color: #fff; border-color: var(--hk-blue); }
+.hk-testimonials__dots { display: flex; gap: 8px; }
+.hk-testimonials__dot {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: var(--hk-border); cursor: pointer;
+  transition: all var(--hk-transition-fast);
+}
+.hk-testimonials__dot--active { width: 24px; border-radius: 4px; background: var(--hk-blue); }
+
+/* ===== FAQ ===== */
+.hk-faq__container { max-width: 760px; }
+.hk-faq__list { display: flex; flex-direction: column; gap: 14px; }
+.hk-faq__item {
+  background: var(--hk-white);
+  border: 1px solid var(--hk-border-soft);
+  border-radius: var(--hk-radius-sm);
+  overflow: hidden;
+  transition: box-shadow var(--hk-transition);
+}
+.hk-faq__item--open { box-shadow: var(--hk-shadow); border-color: var(--hk-border); }
+.hk-faq__question {
+  width: 100%;
+  display: flex; align-items: center; justify-content: space-between;
+  font-family: var(--hk-font-head);
+  font-weight: 600; font-size: 1rem;
+  padding: 20px 24px;
+  text-align: left;
+  color: var(--hk-navy);
+}
+.hk-faq__icon {
+  flex-shrink: 0;
+  width: 24px; height: 24px;
+  position: relative;
+  margin-left: 16px;
+}
+.hk-faq__icon::before, .hk-faq__icon::after {
+  content: ""; position: absolute;
+  top: 50%; left: 50%;
+  background: var(--hk-blue);
+  border-radius: 2px;
+  transition: transform var(--hk-transition);
+}
+.hk-faq__icon::before { width: 14px; height: 2px; transform: translate(-50%, -50%); }
+.hk-faq__icon::after { width: 2px; height: 14px; transform: translate(-50%, -50%); }
+.hk-faq__item--open .hk-faq__icon::after { transform: translate(-50%, -50%) rotate(90deg); opacity: 0; }
+.hk-faq__answer {
+  max-height: 0; overflow: hidden;
+  transition: max-height 0.4s ease;
+}
+.hk-faq__answer p { padding: 0 24px 20px; color: var(--hk-navy-muted); font-size: 0.95rem; }
+
+/* ===== CTA ===== */
+.hk-cta-section { padding: 80px 0; }
+.hk-cta {
+  border-radius: var(--hk-radius-lg);
+  padding: 64px 40px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.hk-cta::before {
+  content: ""; position: absolute; inset: 0;
+  background: var(--hk-gradient-soft);
+  z-index: -1;
+}
+.hk-cta__title { font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 800; margin-bottom: 14px; }
+.hk-cta__text { color: var(--hk-navy-muted); font-size: 1.1rem; margin-bottom: 32px; }
+
+/* ===== CONTACT ===== */
+.hk-contact__grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 48px; align-items: start; }
+.hk-contact__intro { color: var(--hk-navy-light); font-size: 1.05rem; margin-bottom: 32px; }
+.hk-contact__list { display: flex; flex-direction: column; gap: 20px; margin-bottom: 32px; }
+.hk-contact__list li { display: flex; gap: 14px; align-items: flex-start; }
+.hk-contact__icon {
+  flex-shrink: 0;
+  width: 44px; height: 44px;
+  background: var(--hk-soft);
+  border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.2rem;
+}
+.hk-contact__list strong { display: block; font-family: var(--hk-font-head); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--hk-navy-muted); margin-bottom: 2px; }
+.hk-contact__list a, .hk-contact__list span { font-family: var(--hk-font-head); font-weight: 600; color: var(--hk-navy); }
+.hk-contact__list a:hover { color: var(--hk-blue); }
+.hk-contact__socials { display: flex; gap: 12px; }
+.hk-social-btn {
+  width: 48px; height: 48px;
+  border-radius: 14px;
+  background: var(--hk-white);
+  border: 1px solid var(--hk-border-soft);
+  color: var(--hk-navy);
+  display: flex; align-items: center; justify-content: center;
+  transition: all var(--hk-transition);
+}
+.hk-social-btn:hover { background: var(--hk-gradient); color: #fff; border-color: transparent; transform: translateY(-4px); box-shadow: var(--hk-shadow-blue); }
+
+.hk-contact__form { border-radius: var(--hk-radius); padding: 36px; }
+.hk-form__row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.hk-form__field { margin-bottom: 18px; }
+.hk-form__field label {
+  display: block;
+  font-family: var(--hk-font-head);
+  font-weight: 600; font-size: 0.85rem;
+  margin-bottom: 6px;
+  color: var(--hk-navy);
+}
+.hk-form__field input,
+.hk-form__field select,
+.hk-form__field textarea {
+  width: 100%;
+  font-family: var(--hk-font-body);
+  font-size: 0.95rem;
+  color: var(--hk-navy);
+  background: var(--hk-gray);
+  border: 1.5px solid var(--hk-border-soft);
+  border-radius: var(--hk-radius-sm);
+  padding: 12px 16px;
+  transition: all var(--hk-transition-fast);
+}
+.hk-form__field input:focus,
+.hk-form__field select:focus,
+.hk-form__field textarea:focus {
+  outline: none;
+  border-color: var(--hk-blue);
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(79, 140, 255, 0.12);
+}
+.hk-form__field textarea { resize: vertical; }
+.hk-form__error {
+  display: block;
+  font-size: 0.8rem;
+  color: #E5484D;
+  margin-top: 4px;
+  min-height: 16px;
+  opacity: 0;
+  transition: opacity var(--hk-transition-fast);
+}
+.hk-form__field--error input,
+.hk-form__field--error select,
+.hk-form__field--error textarea { border-color: #E5484D; }
+.hk-form__field--error .hk-form__error { opacity: 1; }
+.hk-form__success {
+  display: none;
+  margin-top: 16px;
+  padding: 14px 20px;
+  background: #E8F8EE;
+  border: 1px solid #B8E9C8;
+  border-radius: var(--hk-radius-sm);
+  color: #1A7A3E;
+  font-weight: 600;
+  font-size: 0.92rem;
+  text-align: center;
+}
+.hk-form__success--show { display: block; animation: hk-fade-up 0.5s ease; }
+
+@keyframes hk-fade-up {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== FOOTER ===== */
+.hk-footer { background: var(--hk-navy); color: #fff; padding: 60px 0 30px; }
+.hk-footer__inner {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 24px; flex-wrap: wrap;
+  padding-bottom: 30px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.hk-footer__brand { display: flex; align-items: center; gap: 14px; }
+.hk-footer__logo {
+  font-family: var(--hk-font-head); font-weight: 800;
+  background: var(--hk-gradient);
+  width: 44px; height: 44px;
+  border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+}
+.hk-footer__brand strong { font-family: var(--hk-font-head); font-size: 1.1rem; }
+.hk-footer__brand p { font-size: 0.85rem; color: rgba(255, 255, 255, 0.6); }
+.hk-footer__socials { display: flex; gap: 12px; }
+.hk-footer__socials a {
+  width: 42px; height: 42px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: rgba(255, 255, 255, 0.8);
+  display: flex; align-items: center; justify-content: center;
+  transition: all var(--hk-transition-fast);
+}
+.hk-footer__socials a:hover { background: var(--hk-blue); color: #fff; border-color: transparent; transform: translateY(-3px); }
+.hk-footer__bottom {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; flex-wrap: wrap;
+  padding-top: 24px;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.5);
+}
+.hk-footer__tagline { font-style: italic; }
+
+/* ===== BACK TO TOP ===== */
+.hk-backtop {
+  position: fixed; bottom: 28px; right: 28px;
+  width: 48px; height: 48px;
+  border-radius: 50%;
+  background: var(--hk-gradient);
+  color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: var(--hk-shadow-blue);
+  opacity: 0; visibility: hidden;
+  transform: translateY(20px);
+  transition: all var(--hk-transition);
+  z-index: 800;
+}
+.hk-backtop--show { opacity: 1; visibility: visible; transform: translateY(0); }
+.hk-backtop:hover { transform: translateY(-4px); }
+
+/* ===== VIDEO LIGHTBOX ===== */
+.hk-lightbox {
+  position: fixed; inset: 0;
+  background: rgba(30, 42, 59, 0.85);
+  backdrop-filter: blur(8px);
+  z-index: 9500;
+  display: flex; align-items: center; justify-content: center;
+  padding: 24px;
+  opacity: 0; visibility: hidden;
+  transition: opacity var(--hk-transition), visibility var(--hk-transition);
+}
+.hk-lightbox--open { opacity: 1; visibility: visible; }
+.hk-lightbox__close {
+  position: absolute; top: 24px; right: 24px;
+  width: 48px; height: 48px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  font-size: 1.8rem;
+  display: flex; align-items: center; justify-content: center;
+  transition: background var(--hk-transition-fast);
+}
+.hk-lightbox__close:hover { background: rgba(255, 255, 255, 0.3); }
+.hk-lightbox__frame {
+  width: 100%; max-width: 800px;
+  aspect-ratio: 16/9;
+  border-radius: var(--hk-radius);
+  overflow: hidden;
+  background: #000;
+  transform: scale(0.9);
+  transition: transform var(--hk-transition);
+}
+.hk-lightbox--open .hk-lightbox__frame { transform: scale(1); }
+.hk-lightbox__frame iframe { width: 100%; height: 100%; border: 0; }
+
+/* ===== SCROLL REVEAL ANIMATION ===== */
+.hk-reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.hk-reveal--visible { opacity: 1; transform: translateY(0); }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .hk-nav__menu {
+    position: fixed; top: 0; right: -100%;
+    width: 280px; height: 100vh;
+    background: var(--hk-glass-bg);
+    backdrop-filter: blur(20px);
+    flex-direction: column;
+    padding: 90px 24px 24px;
+    gap: 8px;
+    transition: right var(--hk-transition);
+    box-shadow: -10px 0 40px rgba(0,0,0,0.1);
+  }
+  .hk-nav__menu--open { right: 0; }
+  .hk-nav__link { padding: 14px 18px; font-size: 1rem; }
+  .hk-nav__toggle { display: flex; }
+  .hk-nav__cta { display: none; }
+
+  .hk-hero__grid { grid-template-columns: 1fr; gap: 48px; }
+  .hk-hero__right { order: -1; }
+  .hk-hero__visual { max-width: 320px; }
+
+  .hk-about__grid { grid-template-columns: 1fr; gap: 32px; }
+  .hk-experience__grid { grid-template-columns: 1fr; }
+  .hk-portfolio__grid { grid-template-columns: 1fr; }
+  .hk-stats__grid { grid-template-columns: repeat(3, 1fr); }
+  .hk-achievements__grid { grid-template-columns: repeat(2, 1fr); }
+  .hk-why__grid { grid-template-columns: repeat(2, 1fr); }
+  .hk-process__timeline { grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .hk-process__timeline::before { display: none; }
+  .hk-testimonial-card { flex: 0 0 calc(50% - 12px); }
+}
+
+@media (max-width: 640px) {
+  .hk-section { padding: 70px 0; }
+  .hk-container { padding: 0 18px; }
+  .hk-section__head { margin-bottom: 36px; }
+
+  .hk-hero { padding: 120px 0 60px; }
+  .hk-hero__actions { flex-direction: column; }
+  .hk-hero__actions .hk-btn { width: 100%; }
+  .hk-hero__meta { gap: 24px; }
+  .hk-badge { font-size: 0.72rem; padding: 6px 12px; }
+
+  .hk-education__grid { grid-template-columns: 1fr; }
+  .hk-skills__grid { grid-template-columns: repeat(2, 1fr); }
+  .hk-services__grid { grid-template-columns: 1fr; }
+  .hk-stats__grid { grid-template-columns: repeat(2, 1fr); }
+  .hk-achievements__grid { grid-template-columns: 1fr; }
+  .hk-why__grid { grid-template-columns: 1fr; }
+  .hk-languages__grid { grid-template-columns: 1fr; }
+  .hk-process__timeline { grid-template-columns: repeat(2, 1fr); }
+  .hk-testimonial-card { flex: 0 0 100%; }
+
+  .hk-form__row { grid-template-columns: 1fr; gap: 0; }
+  .hk-contact__form { padding: 24px; }
+  .hk-cta { padding: 40px 24px; }
+
+  .hk-footer__inner { flex-direction: column; text-align: center; }
+  .hk-footer__bottom { flex-direction: column; text-align: center; }
+}
+
+/* ===== REDUCED MOTION ===== */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+  .hk-reveal { opacity: 1; transform: none; }
+}
+
+</style>
+<script>/* ============================================================
+   HARGUN KAUR — Portfolio JavaScript
+   All IDs/functions prefixed with "hk" to avoid conflicts.
+   Vanilla JS only — no dependencies.
+   ============================================================ */
+
+(function () {
+  'use strict';
+
+  /* ---------- PAGE LOADER ---------- */
+  window.addEventListener('load', function () {
+    var loader = document.getElementById('hkLoader');
+    if (loader) {
+      setTimeout(function () {
+        loader.classList.add('hk-loader--hidden');
+      }, 600);
+    }
+  });
+
+  /* ---------- SCROLL PROGRESS BAR ---------- */
+  var progressBar = document.getElementById('hkScrollProgress');
+  function updateScrollProgress() {
+    var scrollTop = window.scrollY;
+    var docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    var pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+    if (progressBar) progressBar.style.width = pct + '%';
+  }
+
+  /* ---------- NAVIGATION: glass on scroll + active link ---------- */
+  var nav = document.getElementById('hkNav');
+  var navLinks = document.querySelectorAll('.hk-nav__link');
+  var sections = document.querySelectorAll('main section[id]');
+
+  function updateNav() {
+    if (window.scrollY > 30) {
+      nav.classList.add('hk-nav--scrolled');
+    } else {
+      nav.classList.remove('hk-nav--scrolled');
+    }
+
+    // Active link tracking
+    var current = '';
+    sections.forEach(function (sec) {
+      var top = sec.offsetTop - 120;
+      if (window.scrollY >= top) current = sec.id;
+    });
+    navLinks.forEach(function (link) {
+      link.classList.remove('hk-nav__link--active');
+      if (link.getAttribute('href') === '#' + current) {
+        link.classList.add('hk-nav__link--active');
+      }
+    });
+  }
+
+  /* ---------- MOBILE MENU ---------- */
+  var navToggle = document.getElementById('hkNavToggle');
+  var navMenu = document.getElementById('hkNavMenu');
+
+  if (navToggle && navMenu) {
+    navToggle.addEventListener('click', function () {
+      var open = navMenu.classList.toggle('hk-nav__menu--open');
+      navToggle.classList.toggle('hk-nav__toggle--open', open);
+      navToggle.setAttribute('aria-expanded', open);
+    });
+
+    navLinks.forEach(function (link) {
+      link.addEventListener('click', function () {
+        navMenu.classList.remove('hk-nav__menu--open');
+        navToggle.classList.remove('hk-nav__toggle--open');
+        navToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+
+  /* ---------- SCROLL REVEAL (IntersectionObserver) ---------- */
+  var revealEls = document.querySelectorAll('.hk-reveal');
+  if ('IntersectionObserver' in window) {
+    var revealObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry, i) {
+        if (entry.isIntersecting) {
+          // Stagger slightly for grouped elements
+          setTimeout(function () {
+            entry.target.classList.add('hk-reveal--visible');
+          }, (i % 4) * 80);
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+    revealEls.forEach(function (el) { revealObserver.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add('hk-reveal--visible'); });
+  }
+
+  /* ---------- ANIMATED COUNTERS ---------- */
+  var counters = document.querySelectorAll('.hk-stat-card__num');
+  var countersDone = false;
+
+  function animateCounters() {
+    if (countersDone) return;
+    var statsSection = document.getElementById('stats');
+    if (!statsSection) return;
+    var rect = statsSection.getBoundingClientRect();
+    if (rect.top < window.innerHeight * 0.8) {
+      countersDone = true;
+      counters.forEach(function (el) {
+        var target = parseInt(el.getAttribute('data-count'), 10) || 0;
+        var suffix = el.getAttribute('data-suffix') || '';
+        var duration = 1600;
+        var start = 0;
+        var startTime = null;
+
+        function step(timestamp) {
+          if (!startTime) startTime = timestamp;
+          var progress = Math.min((timestamp - startTime) / duration, 1);
+          // Ease-out cubic
+          var eased = 1 - Math.pow(1 - progress, 3);
+          el.textContent = Math.floor(eased * target) + suffix;
+          if (progress < 1) {
+            requestAnimationFrame(step);
+          } else {
+            el.textContent = target + suffix;
+          }
+        }
+        requestAnimationFrame(step);
+      });
+    }
+  }
+
+  /* ---------- INTERACTIVE CURSOR (desktop) ---------- */
+  var cursor = document.getElementById('hkCursor');
+  var cursorDot = document.getElementById('hkCursorDot');
+
+  if (cursor && cursorDot && window.matchMedia('(min-width: 1025px)').matches) {
+    var mouseX = 0, mouseY = 0;
+    var cursorX = 0, cursorY = 0;
+
+    document.addEventListener('mousemove', function (e) {
+      mouseX = e.clientX;
+      mouseY = e.clientY;
+      cursorDot.style.transform = 'translate(' + mouseX + 'px, ' + mouseY + 'px) translate(-50%, -50%)';
+    });
+
+    // Smooth follow for outer ring
+    function followCursor() {
+      cursorX += (mouseX - cursorX) * 0.18;
+      cursorY += (mouseY - cursorY) * 0.18;
+      cursor.style.transform = 'translate(' + cursorX + 'px, ' + cursorY + 'px) translate(-50%, -50%)';
+      requestAnimationFrame(followCursor);
+    }
+    followCursor();
+
+    // Hover effect on interactive elements
+    var hoverTargets = document.querySelectorAll('a, button, .hk-skill-card, .hk-service-card, .hk-portfolio-card, .hk-why-card, .hk-magnetic');
+    hoverTargets.forEach(function (el) {
+      el.addEventListener('mouseenter', function () { cursor.classList.add('hk-cursor--hover'); });
+      el.addEventListener('mouseleave', function () { cursor.classList.remove('hk-cursor--hover'); });
+    });
+  } else if (cursor && cursorDot) {
+    cursor.style.display = 'none';
+    cursorDot.style.display = 'none';
+  }
+
+  /* ---------- MAGNETIC BUTTONS ---------- */
+  var magnetics = document.querySelectorAll('.hk-magnetic');
+  if (window.matchMedia('(min-width: 1025px)').matches) {
+    magnetics.forEach(function (el) {
+      el.addEventListener('mousemove', function (e) {
+        var rect = el.getBoundingClientRect();
+        var x = e.clientX - rect.left - rect.width / 2;
+        var y = e.clientY - rect.top - rect.height / 2;
+        el.style.transform = 'translate(' + (x * 0.25) + 'px, ' + (y * 0.35) + 'px)';
+      });
+      el.addEventListener('mouseleave', function () {
+        el.style.transform = '';
+      });
+    });
+  }
+
+  /* ---------- MOUSE PARALLAX ON HERO BADGES ---------- */
+  var heroVisual = document.querySelector('.hk-hero__visual');
+  var badges = document.querySelectorAll('.hk-badge');
+  if (heroVisual && badges.length && window.matchMedia('(min-width: 1025px)').matches) {
+    heroVisual.addEventListener('mousemove', function (e) {
+      var rect = heroVisual.getBoundingClientRect();
+      var x = (e.clientX - rect.left - rect.width / 2) / rect.width;
+      var y = (e.clientY - rect.top - rect.height / 2) / rect.height;
+      badges.forEach(function (badge, i) {
+        var depth = (i + 1) * 8;
+        badge.style.transform = 'translate(' + (x * depth) + 'px, ' + (y * depth) + 'px)';
+      });
+    });
+    heroVisual.addEventListener('mouseleave', function () {
+      badges.forEach(function (badge) { badge.style.transform = ''; });
+    });
+  }
+
+  /* ---------- TESTIMONIALS CAROUSEL ---------- */
+  var track = document.getElementById('hkTestimonialTrack');
+  var prevBtn = document.getElementById('hkTestimonialPrev');
+  var nextBtn = document.getElementById('hkTestimonialNext');
+  var dotsContainer = document.getElementById('hkTestimonialDots');
+
+  if (track && prevBtn && nextBtn) {
+    var cards = track.querySelectorAll('.hk-testimonial-card');
+    var totalCards = cards.length;
+    var currentIndex = 0;
+    var autoplayTimer = null;
+
+    function getVisibleCount() {
+      if (window.innerWidth <= 640) return 1;
+      if (window.innerWidth <= 1024) return 2;
+      return 3;
+    }
+
+    function maxIndex() {
+      var visible = getVisibleCount();
+      return Math.max(0, totalCards - visible);
+    }
+
+    function buildDots() {
+      if (!dotsContainer) return;
+      dotsContainer.innerHTML = '';
+      var count = maxIndex() + 1;
+      for (var i = 0; i < count; i++) {
+        var dot = document.createElement('button');
+        dot.className = 'hk-testimonials__dot';
+        dot.setAttribute('aria-label', 'Go to slide ' + (i + 1));
+        if (i === currentIndex) dot.classList.add('hk-testimonials__dot--active');
+        dot.addEventListener('click', function (idx) {
+          return function () { goTo(idx); resetAutoplay(); };
+        }(i));
+        dotsContainer.appendChild(dot);
+      }
+    }
+
+    function updateDots() {
+      if (!dotsContainer) return;
+      var dots = dotsContainer.querySelectorAll('.hk-testimonials__dot');
+      dots.forEach(function (d, i) {
+        d.classList.toggle('hk-testimonials__dot--active', i === currentIndex);
+      });
+    }
+
+    function updateTrack() {
+      var visible = getVisibleCount();
+      var cardWidth = cards[0].getBoundingClientRect().width;
+      var gap = 24;
+      var offset = currentIndex * (cardWidth + gap);
+      track.style.transform = 'translateX(-' + offset + 'px)';
+    }
+
+    function goTo(idx) {
+      currentIndex = Math.max(0, Math.min(idx, maxIndex()));
+      updateTrack();
+      updateDots();
+    }
+
+    function next() { goTo(currentIndex >= maxIndex() ? 0 : currentIndex + 1); }
+    function prev() { goTo(currentIndex <= 0 ? maxIndex() : currentIndex - 1); }
+
+    nextBtn.addEventListener('click', function () { next(); resetAutoplay(); });
+    prevBtn.addEventListener('click', function () { prev(); resetAutoplay(); });
+
+    // Autoplay
+    function startAutoplay() {
+      autoplayTimer = setInterval(next, 5000);
+    }
+    function resetAutoplay() {
+      clearInterval(autoplayTimer);
+      startAutoplay();
+    }
+
+    // Pause on hover
+    var slider = document.getElementById('hkTestimonialSlider');
+    if (slider) {
+      slider.addEventListener('mouseenter', function () { clearInterval(autoplayTimer); });
+      slider.addEventListener('mouseleave', startAutoplay);
+    }
+
+    // Touch swipe
+    var touchStartX = 0;
+    track.addEventListener('touchstart', function (e) { touchStartX = e.touches[0].clientX; }, { passive: true });
+    track.addEventListener('touchend', function (e) {
+      var diff = touchStartX - e.changedTouches[0].clientX;
+      if (Math.abs(diff) > 50) { diff > 0 ? next() : prev(); resetAutoplay(); }
+    }, { passive: true });
+
+    // Recompute on resize
+    var resizeTimer;
+    window.addEventListener('resize', function () {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(function () {
+        currentIndex = Math.min(currentIndex, maxIndex());
+        buildDots();
+        updateTrack();
+      }, 200);
+    });
+
+    buildDots();
+    updateTrack();
+    startAutoplay();
+  }
+
+  /* ---------- FAQ ACCORDION ---------- */
+  var faqItems = document.querySelectorAll('.hk-faq__item');
+  faqItems.forEach(function (item) {
+    var question = item.querySelector('.hk-faq__question');
+    var answer = item.querySelector('.hk-faq__answer');
+
+    question.addEventListener('click', function () {
+      var isOpen = item.classList.contains('hk-faq__item--open');
+
+      // Close all
+      faqItems.forEach(function (other) {
+        other.classList.remove('hk-faq__item--open');
+        other.querySelector('.hk-faq__answer').style.maxHeight = null;
+        other.querySelector('.hk-faq__question').setAttribute('aria-expanded', 'false');
+      });
+
+      // Open clicked if it was closed
+      if (!isOpen) {
+        item.classList.add('hk-faq__item--open');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+        question.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+  /* ---------- VIDEO LIGHTBOX ---------- */
+  var lightbox = document.getElementById('hkLightbox');
+  var lightboxFrame = document.getElementById('hkLightboxFrame');
+  var lightboxClose = document.getElementById('hkLightboxClose');
+  var videoTriggers = document.querySelectorAll('.hk-video-trigger, .hk-portfolio-card__play');
+
+  function openLightbox(url) {
+    if (!lightbox || !url) return;
+    lightboxFrame.innerHTML = '<iframe src="' + url + '?autoplay=1" title="Video player" allow="autoplay; encrypted-media" allowfullscreen></iframe>';
+    lightbox.classList.add('hk-lightbox--open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeLightbox() {
+    if (!lightbox) return;
+    lightbox.classList.remove('hk-lightbox--open');
+    document.body.style.overflow = '';
+    setTimeout(function () { lightboxFrame.innerHTML = ''; }, 400);
+  }
+
+  videoTriggers.forEach(function (trigger) {
+    trigger.addEventListener('click', function (e) {
+      e.preventDefault();
+      var card = trigger.closest('.hk-portfolio-card');
+      var url = card ? card.getAttribute('data-video') : null;
+      openLightbox(url);
+    });
+  });
+
+  if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
+  if (lightbox) lightbox.addEventListener('click', function (e) {
+    if (e.target === lightbox) closeLightbox();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeLightbox();
+  });
+
+  /* ---------- CONTACT FORM VALIDATION ---------- */
+  (function() {
+  /* ---------- CONTACT FORM VALIDATION ---------- */
+  document.addEventListener("DOMContentLoaded", function() {
+    var form = document.getElementById('hkContactForm');
+    var submitBtn = document.getElementById('hkSubmitBtn');
+    var successMsg = document.getElementById('hkFormSuccess');
+
+    // If the form isn't even on this page, stop immediately so nothing breaks
+    if (!form) return;
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var valid = true;
+
+      function showError(fieldId, message) {
+        var field = document.getElementById(fieldId);
+        if (!field) return; 
+        
+        var fieldWrap = field.closest('.hk-form__field');
+        var errorEl = fieldWrap ? fieldWrap.querySelector('.hk-form__error') : null;
+        
+        if (message && fieldWrap && errorEl) {
+          fieldWrap.classList.add('hk-form__field--error');
+          errorEl.textContent = message;
+          valid = false;
+        } else if (fieldWrap && errorEl) {
+          fieldWrap.classList.remove('hk-form__field--error');
+          errorEl.textContent = '';
+        }
+      }
+
+      var nameEl = document.getElementById('hkName');
+      var emailEl = document.getElementById('hkEmail');
+      var messageEl = document.getElementById('hkMessage');
+
+      var name = nameEl ? nameEl.value.trim() : '';
+      var email = emailEl ? emailEl.value.trim() : '';
+      var messageText = messageEl ? messageEl.value.trim() : '';
+
+      if (nameEl) showError('hkName', name.length < 2 ? 'Please enter your name.' : '');
+      if (emailEl) showError('hkEmail', !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ? 'Please enter a valid email.' : '');
+      if (messageEl) showError('hkMessage', messageText.length < 10 ? 'Message must be at least 10 characters.' : '');
+
+      if (!valid) return;
+
+      if (submitBtn) {
+        submitBtn.classList.add('hk-btn--loading');
+        submitBtn.disabled = true;
+      }
+
+      setTimeout(function () {
+        if (submitBtn) {
+          submitBtn.classList.remove('hk-btn--loading');
+          submitBtn.disabled = false;
+        }
+        form.reset();
+        if (successMsg) {
+          successMsg.classList.add('hk-form__success--show');
+          setTimeout(function () { successMsg.classList.remove('hk-form__success--show'); }, 5000);
+        }
+      }, 1500);
+    });
+  });
+})();
+
+  /* ---------- BACK TO TOP ---------- */
+  var backTop = document.getElementById('hkBackTop');
+  function updateBackTop() {
+    if (!backTop) return;
+    if (window.scrollY > 500) {
+      backTop.classList.add('hk-backtop--show');
+    } else {
+      backTop.classList.remove('hk-backtop--show');
+    }
+  }
+  if (backTop) {
+    backTop.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  /* ---------- FOOTER YEAR ---------- */
+  var yearEl = document.getElementById('hkYear');
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  /* ---------- SCROLL EVENT (throttled) ---------- */
+  var ticking = false;
+  window.addEventListener('scroll', function () {
+    if (!ticking) {
+      requestAnimationFrame(function () {
+        updateScrollProgress();
+        updateNav();
+        updateBackTop();
+        animateCounters();
+        ticking = false;
+      });
+      ticking = true;
+    }
+  });
+
+  // Initial calls
+  updateScrollProgress();
+  updateNav();
+  updateBackTop();
+  animateCounters();
+
+})();
+</script>
